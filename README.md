@@ -2,6 +2,16 @@
 
 WT-Offline（War Thunder Offline）中系战机增强模组，当前版本 **1.15.9**。
 
+## ⚠️ 挂架来源与致谢（双联挂架 / SDB 挂架）
+
+本版本的**双联挂架**和 **YL-14（SDB）小直径炸弹挂架**（含三联/六联 SDB 架、分体/双联挂架、侧卫中线双挂、J-35 外挂分叉导轨等）改编自：
+
+- **作者**：**子成_Zicheng**
+- **原 MOD**：**🇨🇳 中国空军武器增强 MOD**（`cn_air_weapons` v1.0.0，`WTO-cn_air_weapons-v1.0.0.zip`）
+- **原包下载链接**：https://filebin.net/c3d0ff58ec984c5bbee147
+
+原包资源与具体改动见包内 `RACK-CREDITS.txt`。原包未明确说明这些挂架的再发布授权，公开分发前请向原作者确认。
+
 ## 下载
 
 到 [Releases](../../releases) 页面下载最新 `PLAAF-1.15.9-*.zip` 及对应 `.sha256` 文件。
